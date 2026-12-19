@@ -22,4 +22,5 @@
 
 **Open-Source Contributions**
 - [`ggml-org/llama.cpp#31638`](https://github.com/ggml-org/llama.cpp/pull/31638) — Fixed `/v1/responses` tool-call completion events and limit stop-reason handling (Merged).
+- [`flashrt-project/FlashRT#298`](https://github.com/flashrt-project/FlashRT/pull/298) — Fixed Pi0.5 RTX prompt retry after pipeline construction failure (Merged).
 - `OI-wiki/OI-wiki` ([`#7038`](https://github.com/OI-wiki/OI-wiki/pull/7038), [`#7039`](https://github.com/OI-wiki/OI-wiki/pull/7039)) — Fixed Java `PriorityQueue` complexity annotations and `TreeSet` documentation (Merged).
